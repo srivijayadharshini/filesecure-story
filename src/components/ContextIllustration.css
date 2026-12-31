@@ -1,0 +1,48 @@
+.context-illustration {
+  width: 96px;
+  margin: 0;
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+
+.context-illustration svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.context-illustration figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.context-illustration.is-compact {
+  width: 72px;
+}
+
+.fill-soft { fill: #d7dfe0; }
+.fill-gold { fill: #c9a96e; }
+.fill-navy { fill: #101a22; }
+.stroke-navy {
+  fill: none;
+  stroke: #101a22;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.stroke-gold {
+  fill: none;
+  stroke: #c9a96e;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.stroke-muted {
+  fill: none;
+  stroke: #87949a;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
